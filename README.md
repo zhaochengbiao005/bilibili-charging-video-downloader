@@ -1,5 +1,7 @@
 # B站充电视频下载器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/zhaochengbiao005/mitnc/blob/main/LICENSE)
+
 一个面向 Windows 桌面的 B站视频下载工具，支持视频解析、清晰度选择、批量下载、弹幕处理、音频导出和下载历史管理。
 
 > 本项目仅用于个人学习、备份与技术研究。请遵守 B站用户协议、版权规则和内容创作者权益，不要用于未授权传播。
@@ -77,4 +79,4 @@ FFmpeg 官网：[https://ffmpeg.org/](https://ffmpeg.org/)
 
 ## 开源许可
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布。

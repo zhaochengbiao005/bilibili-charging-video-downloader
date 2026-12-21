@@ -1,7 +1,7 @@
 {
   "name": "rust-bilibili-downloader",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../LICENSE",
   "version": "1.0.8",
   "type": "module",
   "scripts": {
